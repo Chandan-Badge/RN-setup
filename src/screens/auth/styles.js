@@ -31,10 +31,16 @@ const styles = StyleSheet.create({
         marginTop: hp(1),
         marginLeft: wp(4)
     },
-    proimg: {
-        height: wpPx(100),
-        width: wpPx(100),
-        marginTop: hp(6)
+    appNameContainer: {
+        minHeight: wpPx(100),
+        marginTop: hp(6),
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+    appName: {
+        fontSize: RF(30),
+        color: Constants.black,
+        fontFamily: FONTS.Bold,
     },
     proimg2: {
         height: hp(18),

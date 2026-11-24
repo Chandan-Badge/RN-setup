@@ -1,4 +1,4 @@
-package com.basic-rn
+package com.testapp
 
 import android.app.Application
 import com.facebook.react.PackageList

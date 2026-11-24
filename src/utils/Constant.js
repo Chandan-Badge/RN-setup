@@ -2,7 +2,7 @@ const prodUrl = 'https://api.basic-rn.one/';
 const devUrl = 'http://192.168.0.111:8001'
 
 let apiUrl = devUrl;
-export const Googlekey = 'AIzaSyBSJ4feXtXRl7L4BxOrMubz8fciujaMBTk';
+export const Googlekey = '';
 export const Currency = '$';
 
 const Constants = {

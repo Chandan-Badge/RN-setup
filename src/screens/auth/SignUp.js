@@ -10,6 +10,7 @@ import {
 } from 'react-native';
 import React, { useContext, useEffect, useState } from 'react';
 import styles from './styles';
+import { displayName } from '../../../app.json';
 import { navigate, reset } from '../../utils/navigationRef';
 import Constants from '../../utils/Constant';
 import * as Yup from 'yup';
@@ -75,7 +76,9 @@ const SignUp = () => {
                 {/* <View > */}
                 <View style={styles.buttompart} >
 
-                    <Image source={require('../../Assets/images/logo.png')} style={styles.proimg} />
+                    <View style={styles.appNameContainer}>
+                        <Text style={styles.appName}>{displayName}</Text>
+                    </View>
                     <Text style={styles.headtxt} >SignUp</Text>
                     {showEmail && <View style={styles.buttompart}>
                         <View>

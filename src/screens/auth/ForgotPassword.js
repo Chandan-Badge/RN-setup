@@ -3,10 +3,10 @@ import {
     Text,
     TextInput,
     TouchableOpacity,
-    Image,
 } from 'react-native';
 import React, { useContext, useState } from 'react';
 import styles from './styles';
+import { displayName } from '../../../app.json';
 import { navigate, reset } from '../../utils/navigationRef';
 import Constants from '../../utils/Constant';
 import * as Yup from 'yup';
@@ -160,7 +160,9 @@ const ForgotPassword = () => {
         <View style={styles.container}>
 
             <View style={styles.buttompart} >
-                <Image source={require('../../Assets/images/logo.png')} style={styles.proimg} />
+                <View style={styles.appNameContainer}>
+                    <Text style={styles.appName}>{displayName}</Text>
+                </View>
                 <Text style={styles.headtxt} >Forgot Password</Text>
                 <Text style={styles.headtxt1} >Enter your registered email address and we’ll send you a link to reset your password.</Text>
                 {step === 0 && <View>
