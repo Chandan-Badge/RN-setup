@@ -1,4 +1,4 @@
-const prodUrl = 'https://api.basic-rn.one/';
+const prodUrl = 'https://api.testapp.one/';
 const devUrl = 'http://192.168.0.111:8001'
 
 let apiUrl = devUrl;
