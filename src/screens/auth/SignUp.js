@@ -175,15 +175,15 @@ const SignUp = () => {
 
                     </View>}
                     <TouchableOpacity style={styles.socialbtncov} onPress={() => { }}>
-                        <Image source={require('../../Assets/images/g-logo.png')} style={{ height: 35, width: 35 }} />
+                        <Image source={require('../../assets/images/g-logo.png')} style={{ height: 35, width: 35 }} />
                         <Text style={styles.socialbtntxt}>Sign Up with Google</Text>
                     </TouchableOpacity>
                     <TouchableOpacity style={styles.socialbtncov} onPress={() => { }}>
-                        <Image source={require('../../Assets/images/apple.png')} style={{ height: 35, width: 35, }} resizeMode='contain' />
+                        <Image source={require('../../assets/images/apple.png')} style={{ height: 35, width: 35, }} resizeMode='contain' />
                         <Text style={styles.socialbtntxt}>Sign Up with Apple</Text>
                     </TouchableOpacity>
                     {!showEmail && <TouchableOpacity style={styles.socialbtncov} onPress={() => setShowEmail(true)}>
-                        <Image source={require('../../Assets/images/mail.png')} style={{ height: 35, width: 35, }} resizeMode='contain' />
+                        <Image source={require('../../assets/images/mail.png')} style={{ height: 35, width: 35, }} resizeMode='contain' />
                         <Text style={styles.socialbtntxt}>Sign Up with Email</Text>
                     </TouchableOpacity>}
                 </View>

@@ -5,7 +5,7 @@ import Constants, { FONTS } from '../utils/Constant';
 import Home from '../screens/app/Home'
 import Reports from '../screens/app/Report'
 import Settings from '../screens/app/Settings'
-import { HomeIcon, SettingIcon, ReportIcon } from '../Assets/theme'
+import { HomeIcon, SettingIcon, ReportIcon } from '../assets/theme'
 
 
 

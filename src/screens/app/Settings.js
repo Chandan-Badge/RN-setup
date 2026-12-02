@@ -27,7 +27,7 @@ const Settings = (props) => {
                         onPress={() => { }
                         }>
                         <Image
-                            source={require('../../Assets/images/profile2.png')}
+                            source={require('../../assets/images/profile2.png')}
                             style={styles.hi}
                         />
                     </TouchableOpacity>
